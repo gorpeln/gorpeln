@@ -52,12 +52,12 @@
 ### <a href="https://gorpeln.top" target="_blank">最近博客</a>
  
 <!-- blog starts -->
-* `2026-02-15` · [免费领取Synology C2的30G对象存储空间](https://gorpeln.top/article/17711167178)
-* `2026-01-18` · [用HuggingFace搭建100G超大图床](https://gorpeln.top/article/17687280368)
-* `2025-12-14` · [毫无破绽的自我批评](https://gorpeln.top/article/17657167928)
-* `2025-11-29` · [时光本的故事 - 始于热爱，归于珍藏](https://gorpeln.top/article/17644183553)
-* `2025-10-03` · [给博客图片添加水印](https://gorpeln.top/article/17594958674)
-* `2025-09-30` · [博客CDN流量异常](https://gorpeln.top/article/17592227011)
+* `2026-10-18` · [系统集成项目管理工程师](https://gorpeln.top/article/17923219777)
+* `2026-10-11` · [第21节 - 计算专题（挣值计算、其他）](https://gorpeln.top/sipme/17917213557)
+* `2026-10-11` · [第20节 - 计算专题（单代号、双代号、六标识图、时标网络图）](https://gorpeln.top/sipme/17916942797)
+* `2026-10-07` · [第19节 - 计算专题（三点估算、决策树分析、沟通渠道）](https://gorpeln.top/sipme/17913431697)
+* `2026-10-06` · [第18章 - 职业道德规范](https://gorpeln.top/sipme/17912850707)
+* `2026-10-03` · [第17章 - 法律法规和标准规范](https://gorpeln.top/sipme/17910422347)
 <!-- blog ends -->
  
 <p align="right"><a href="https://gorpeln.top/archives">全部归档 →</a></p>
