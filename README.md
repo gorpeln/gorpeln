@@ -54,6 +54,10 @@
 <!-- blog starts -->
 * `2026-11-29` · [观潮](https://gorpeln.top/article/17959382137)
 * `2026-10-18` · [系统集成项目管理工程师](https://gorpeln.top/article/17923219777)
+* `2026-06-19` · [网友的绝世文笔](https://gorpeln.top/article/17818709606)
+* `2026-05-01` · [信息处理技术员](https://gorpeln.top/ipt/17776331427)
+* `2026-04-06` · [免费搭建网页归档库 Web Archive](https://gorpeln.top/article/17754788856)
+* `2026-03-07` · [Waline 评论配置自定义邮件通知](https://gorpeln.top/article/17728808438)
 <!-- blog ends -->
  
 <p align="right"><a href="https://gorpeln.top/archives">全部归档 →</a></p>
